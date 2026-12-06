@@ -2,7 +2,7 @@
 
 **Student:** NGOUADJIO Jospin
 
-**Google Colab:** COLAB_LINK
+**Google Colab:** https://colab.research.google.com/drive/19eddnU9wJVKjRcFalYj-T7wDP5rm9t-b
 
 ## Problem
 
